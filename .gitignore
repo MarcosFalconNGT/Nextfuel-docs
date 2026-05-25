@@ -1,0 +1,57 @@
+# =========================
+# Obsidian - archivos personales
+# =========================
+
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/logs/
+.obsidian/graph.json
+
+# Hotkeys personales
+.obsidian/hotkeys.json
+
+# Apariencia/configuración personal opcional
+.obsidian/appearance.json
+
+# Plugins temporales o caché
+.obsidian/plugins/*/data.json
+
+# =========================
+# Sistema operativo
+# =========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Editores
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# Temporales
+# =========================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+# =========================
+# Archivos comprimidos
+# =========================
+
+*.zip
+*.rar
+*.7z
